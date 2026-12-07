@@ -1,6 +1,23 @@
 const createLookup = require("./lookup.js");
 
-test.todo("creates a country currency code lookup for multiple codes");
+test("creates a country currency code lookup for multiple codes", () => {
+  const countryCurrencyPairs = [
+    ["IN", "INR"],
+    ["ES", "EUR"],
+    ["CA", "CAD"],
+    ["GB", "GBP"],
+    ["US", "USD"],
+  ];
+  const result = createLookup(countryCurrencyPairs);
+
+  expect(result).toEqual({
+    IN: "INR",
+    ES: "EUR",
+    CA: "CAD",
+    GB: "GBP",
+    US: "USD",
+  });
+});
 
 /*
 
