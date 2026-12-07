@@ -23,12 +23,26 @@ const tally = require("./tally.js");
 // Given an empty array
 // When passed to tally
 // Then it should return an empty object
-test.todo("tally on an empty array returns an empty object");
+test("tally on an empty array returns an empty object", () => {
+  const array = [];
+  const result = tally(array);
+
+  expect(result).toEqual({});
+});
 
 // Given an array with duplicate items
 // When passed to tally
 // Then it should return counts for each unique item
+test("tally on an array with duplicate items return counts for each unique item", () => {
+  const array = ["butter", "bread", "tomato", "butter", "ketchup", "butter"];
+  const result = tally(array);
+
+  expect(result).toEqual({ butter: 3, bread: 1, tomato: 1, ketchup: 1 });
+});
 
 // Given an invalid input like a string
 // When passed to tally
 // Then it should throw an error
+test("tally on an invalid input like a string returns an error", () => {
+  expect(() => tally("butter")).toThrow();
+});
