@@ -1,1 +1,64 @@
 /** Write your CSS in here **/
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff1df;
+  font-family: Georgia, serif;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.quote-card {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 900px;
+  min-height: 350px;
+  padding: 50px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(180, 120, 50, 0.15);
+  text-align: center;
+}
+
+h1 {
+  color: #e99435;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+#quote {
+  color: #d98b2b;
+  font-size: clamp(20px, 2.5vw, 30px);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+#author {
+  color: #9b7653;
+  font-size: 20px;
+  font-style: italic;
+  text-align: right;
+  margin-top: 30px;
+}
+
+button {
+  background-color: #ffb84d;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #f39c32;
+}
